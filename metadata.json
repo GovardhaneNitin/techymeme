@@ -1,0 +1,5 @@
+{
+  "name": "TechyMeme",
+  "description": "Generate hilarious programming and tech-themed memes from your photos using the Nanobanana (Gemini) model.",
+  "requestFramePermissions": []
+}
