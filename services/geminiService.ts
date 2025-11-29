@@ -13,9 +13,9 @@ import { MemeResponse } from "../types";
 
 /**
  * Gemini model identifier for image analysis and text generation.
- * Using the flash-image variant for optimal performance with visual content.
+ * Using gemini-2.0-flash which supports vision and is available on free tier.
  */
-const MODEL_NAME = "gemini-2.5-flash-image";
+const MODEL_NAME = "gemini-2.0-flash";
 
 /**
  * Custom Error Class for Meme Generation Failures
